@@ -1,0 +1,11 @@
+{
+  "sexpr_parse": "PASS",
+  "unique_references": "PASS",
+  "all_pins_accounted_for": "PASS",
+  "four_bus_reference_nets_separate": "PASS",
+  "shunt_aliases": "PASS",
+  "components": 61,
+  "kicad_cli_available": false,
+  "kicad_open_erc": "NOT RUN",
+  "simulation": "NOT RUN"
+}
