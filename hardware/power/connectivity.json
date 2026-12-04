@@ -1,0 +1,904 @@
+{
+  "source": "user image.png (fileId 5423521), 2026-12-04",
+  "document_revision": "unconfirmed",
+  "components": [
+    {
+      "ref": "U2",
+      "symbol": "LTSR6NP",
+      "value": "LTSR 6-NP",
+      "pins": {
+        "1": "V_A",
+        "2": "V_A",
+        "3": "PS_SENSOR1_LOOP",
+        "4": "PS_SH1_UP",
+        "5": "PS_SENSOR1_LOOP",
+        "6": "PS_SENSOR1_LOOP",
+        "7": "PS_5V_S1",
+        "8": "GND",
+        "9": "PS_OUT1"
+      },
+      "open_pins": [
+        "10"
+      ],
+      "xy": [
+        65,
+        85
+      ]
+    },
+    {
+      "ref": "RSH1",
+      "symbol": "R",
+      "value": "0.02",
+      "pins": {
+        "1": "PS_SH1_UP",
+        "2": "RSH1_2"
+      },
+      "open_pins": [],
+      "xy": [
+        115,
+        85
+      ]
+    },
+    {
+      "ref": "L2",
+      "symbol": "L4PIN",
+      "value": "VALUE NOT SHOWN",
+      "pins": {
+        "1": "RSH1_2",
+        "3": "PS_SW_A"
+      },
+      "open_pins": [
+        "2",
+        "4"
+      ],
+      "xy": [
+        165,
+        85
+      ]
+    },
+    {
+      "ref": "R1",
+      "symbol": "R",
+      "value": "499k",
+      "pins": {
+        "1": "PS_OUT1",
+        "2": "IL1_P"
+      },
+      "open_pins": [],
+      "xy": [
+        115,
+        56
+      ]
+    },
+    {
+      "ref": "R2",
+      "symbol": "R",
+      "value": "499k",
+      "pins": {
+        "1": "IL1_N",
+        "2": "GND"
+      },
+      "open_pins": [],
+      "xy": [
+        165,
+        56
+      ]
+    },
+    {
+      "ref": "L1",
+      "symbol": "R",
+      "value": "30 ohm (bead)",
+      "pins": {
+        "1": "5V",
+        "2": "PS_5V_S1"
+      },
+      "open_pins": [],
+      "xy": [
+        30,
+        120
+      ]
+    },
+    {
+      "ref": "C2",
+      "symbol": "C",
+      "value": "10uF",
+      "pins": {
+        "1": "PS_5V_S1",
+        "2": "GND"
+      },
+      "open_pins": [],
+      "xy": [
+        85,
+        128
+      ]
+    },
+    {
+      "ref": "C3",
+      "symbol": "C",
+      "value": "0.1uF",
+      "pins": {
+        "1": "PS_5V_S1",
+        "2": "GND"
+      },
+      "open_pins": [],
+      "xy": [
+        130,
+        128
+      ]
+    },
+    {
+      "ref": "U3",
+      "symbol": "LTSR6NP",
+      "value": "LTSR 6-NP",
+      "pins": {
+        "1": "V_B",
+        "2": "V_B",
+        "3": "PS_SENSOR2_LOOP",
+        "4": "PS_SH2_UP",
+        "5": "PS_SENSOR2_LOOP",
+        "6": "PS_SENSOR2_LOOP",
+        "7": "PS_5V_S2",
+        "8": "GND",
+        "9": "PS_OUT2"
+      },
+      "open_pins": [
+        "10"
+      ],
+      "xy": [
+        65,
+        180
+      ]
+    },
+    {
+      "ref": "RSH2",
+      "symbol": "R",
+      "value": "0.02",
+      "pins": {
+        "1": "PS_SH2_UP",
+        "2": "RSH2_2"
+      },
+      "open_pins": [],
+      "xy": [
+        115,
+        180
+      ]
+    },
+    {
+      "ref": "L4",
+      "symbol": "L4PIN",
+      "value": "VALUE NOT SHOWN",
+      "pins": {
+        "1": "RSH2_2",
+        "3": "PS_SW_B"
+      },
+      "open_pins": [
+        "2",
+        "4"
+      ],
+      "xy": [
+        165,
+        180
+      ]
+    },
+    {
+      "ref": "R9",
+      "symbol": "R",
+      "value": "499k",
+      "pins": {
+        "1": "PS_OUT2",
+        "2": "IL2_P"
+      },
+      "open_pins": [],
+      "xy": [
+        115,
+        151
+      ]
+    },
+    {
+      "ref": "R10",
+      "symbol": "R",
+      "value": "499k",
+      "pins": {
+        "1": "IL2_N",
+        "2": "GND"
+      },
+      "open_pins": [],
+      "xy": [
+        165,
+        151
+      ]
+    },
+    {
+      "ref": "L3",
+      "symbol": "R",
+      "value": "30 ohm (bead)",
+      "pins": {
+        "1": "5V",
+        "2": "PS_5V_S2"
+      },
+      "open_pins": [],
+      "xy": [
+        30,
+        215
+      ]
+    },
+    {
+      "ref": "C4",
+      "symbol": "C",
+      "value": "10uF",
+      "pins": {
+        "1": "PS_5V_S2",
+        "2": "GND"
+      },
+      "open_pins": [],
+      "xy": [
+        85,
+        223
+      ]
+    },
+    {
+      "ref": "C5",
+      "symbol": "C",
+      "value": "0.1uF",
+      "pins": {
+        "1": "PS_5V_S2",
+        "2": "GND"
+      },
+      "open_pins": [],
+      "xy": [
+        130,
+        223
+      ]
+    },
+    {
+      "ref": "U4",
+      "symbol": "LTSR6NP",
+      "value": "LTSR 6-NP",
+      "pins": {
+        "1": "V_C",
+        "2": "V_C",
+        "3": "PS_SENSOR3_LOOP",
+        "4": "PS_SH3_UP",
+        "5": "PS_SENSOR3_LOOP",
+        "6": "PS_SENSOR3_LOOP",
+        "7": "PS_5V_S3",
+        "8": "GND",
+        "9": "PS_OUT3"
+      },
+      "open_pins": [
+        "10"
+      ],
+      "xy": [
+        65,
+        275
+      ]
+    },
+    {
+      "ref": "RSH3",
+      "symbol": "R",
+      "value": "0.02",
+      "pins": {
+        "1": "PS_SH3_UP",
+        "2": "RSH3_2"
+      },
+      "open_pins": [],
+      "xy": [
+        115,
+        275
+      ]
+    },
+    {
+      "ref": "L5",
+      "symbol": "L4PIN",
+      "value": "VALUE NOT SHOWN",
+      "pins": {
+        "1": "RSH3_2",
+        "3": "PS_SW_C"
+      },
+      "open_pins": [
+        "2",
+        "4"
+      ],
+      "xy": [
+        165,
+        275
+      ]
+    },
+    {
+      "ref": "R17",
+      "symbol": "R",
+      "value": "499k",
+      "pins": {
+        "1": "PS_OUT3",
+        "2": "IL3_P"
+      },
+      "open_pins": [],
+      "xy": [
+        115,
+        246
+      ]
+    },
+    {
+      "ref": "R18",
+      "symbol": "R",
+      "value": "499k",
+      "pins": {
+        "1": "IL3_N",
+        "2": "GND"
+      },
+      "open_pins": [],
+      "xy": [
+        165,
+        246
+      ]
+    },
+    {
+      "ref": "L6",
+      "symbol": "R",
+      "value": "30 ohm (bead)",
+      "pins": {
+        "1": "5V",
+        "2": "PS_5V_S3"
+      },
+      "open_pins": [],
+      "xy": [
+        30,
+        310
+      ]
+    },
+    {
+      "ref": "C6",
+      "symbol": "C",
+      "value": "10uF",
+      "pins": {
+        "1": "PS_5V_S3",
+        "2": "GND"
+      },
+      "open_pins": [],
+      "xy": [
+        85,
+        318
+      ]
+    },
+    {
+      "ref": "C7",
+      "symbol": "C",
+      "value": "0.1uF",
+      "pins": {
+        "1": "PS_5V_S3",
+        "2": "GND"
+      },
+      "open_pins": [],
+      "xy": [
+        130,
+        318
+      ]
+    },
+    {
+      "ref": "D1",
+      "symbol": "D",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "1": "VBUSP",
+        "2": "PS_SW_A"
+      },
+      "open_pins": [],
+      "xy": [
+        235,
+        75
+      ]
+    },
+    {
+      "ref": "D4",
+      "symbol": "D",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "1": "PS_SW_A",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        235,
+        114
+      ]
+    },
+    {
+      "ref": "Q1",
+      "symbol": "NMOS",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "2": "PS_SW_A",
+        "3": "Q1_Source",
+        "1": "Q1_Gate"
+      },
+      "open_pins": [],
+      "xy": [
+        285,
+        85
+      ]
+    },
+    {
+      "ref": "Q2",
+      "symbol": "NMOS",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "2": "VBUSM",
+        "3": "Q1_Source",
+        "1": "Q2_Gate"
+      },
+      "open_pins": [],
+      "xy": [
+        340,
+        85
+      ]
+    },
+    {
+      "ref": "D2",
+      "symbol": "D",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "1": "VBUSP",
+        "2": "PS_SW_B"
+      },
+      "open_pins": [],
+      "xy": [
+        235,
+        170
+      ]
+    },
+    {
+      "ref": "D5",
+      "symbol": "D",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "1": "PS_SW_B",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        235,
+        209
+      ]
+    },
+    {
+      "ref": "Q3",
+      "symbol": "NMOS",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "2": "PS_SW_B",
+        "3": "Q3_Source",
+        "1": "Q3_Gate"
+      },
+      "open_pins": [],
+      "xy": [
+        285,
+        180
+      ]
+    },
+    {
+      "ref": "Q4",
+      "symbol": "NMOS",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "2": "VBUSM",
+        "3": "Q3_Source",
+        "1": "Q4_Gate"
+      },
+      "open_pins": [],
+      "xy": [
+        340,
+        180
+      ]
+    },
+    {
+      "ref": "D3",
+      "symbol": "D",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "1": "VBUSP",
+        "2": "PS_SW_C"
+      },
+      "open_pins": [],
+      "xy": [
+        235,
+        265
+      ]
+    },
+    {
+      "ref": "D6",
+      "symbol": "D",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "1": "PS_SW_C",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        235,
+        304
+      ]
+    },
+    {
+      "ref": "Q5",
+      "symbol": "NMOS",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "2": "PS_SW_C",
+        "3": "Q5_Source",
+        "1": "Q5_Gate"
+      },
+      "open_pins": [],
+      "xy": [
+        285,
+        275
+      ]
+    },
+    {
+      "ref": "Q6",
+      "symbol": "NMOS",
+      "value": "PART NOT SHOWN",
+      "pins": {
+        "2": "VBUSM",
+        "3": "Q5_Source",
+        "1": "Q6_Gate"
+      },
+      "open_pins": [],
+      "xy": [
+        340,
+        275
+      ]
+    },
+    {
+      "ref": "Cbus1",
+      "symbol": "C",
+      "value": "0.1uF",
+      "pins": {
+        "1": "VBUSP",
+        "2": "VBUSM"
+      },
+      "open_pins": [],
+      "xy": [
+        400,
+        75
+      ]
+    },
+    {
+      "ref": "Cbus4",
+      "symbol": "C",
+      "value": "0.1uF",
+      "pins": {
+        "1": "VBUSM",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        400,
+        125
+      ]
+    },
+    {
+      "ref": "Cbus5",
+      "symbol": "C",
+      "value": "0.1uF",
+      "pins": {
+        "1": "VBUSP",
+        "2": "VBUSM"
+      },
+      "open_pins": [],
+      "xy": [
+        440,
+        75
+      ]
+    },
+    {
+      "ref": "Cbus6",
+      "symbol": "C",
+      "value": "0.1uF",
+      "pins": {
+        "1": "VBUSM",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        440,
+        125
+      ]
+    },
+    {
+      "ref": "Cbus7",
+      "symbol": "C",
+      "value": "0.1uF",
+      "pins": {
+        "1": "VBUSP",
+        "2": "VBUSM"
+      },
+      "open_pins": [],
+      "xy": [
+        480,
+        75
+      ]
+    },
+    {
+      "ref": "Cbus10",
+      "symbol": "C",
+      "value": "0.1uF",
+      "pins": {
+        "1": "VBUSM",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        480,
+        125
+      ]
+    },
+    {
+      "ref": "Cbus2",
+      "symbol": "CP",
+      "value": "220uF",
+      "pins": {
+        "1": "VBUSP",
+        "2": "VBUSM"
+      },
+      "open_pins": [],
+      "xy": [
+        400,
+        185
+      ]
+    },
+    {
+      "ref": "Cbus3",
+      "symbol": "CP",
+      "value": "220uF",
+      "pins": {
+        "1": "VBUSP",
+        "2": "VBUSM"
+      },
+      "open_pins": [],
+      "xy": [
+        450,
+        185
+      ]
+    },
+    {
+      "ref": "Cbus8",
+      "symbol": "CP",
+      "value": "220uF",
+      "pins": {
+        "1": "VBUSM",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        400,
+        240
+      ]
+    },
+    {
+      "ref": "Cbus9",
+      "symbol": "CP",
+      "value": "220uF",
+      "pins": {
+        "1": "VBUSM",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        450,
+        240
+      ]
+    },
+    {
+      "ref": "R3",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "VBUSP",
+        "2": "PS_RB3_0_1"
+      },
+      "open_pins": [],
+      "xy": [
+        395,
+        295
+      ]
+    },
+    {
+      "ref": "R5",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "PS_RB3_0_1",
+        "2": "PS_RB3_0_2"
+      },
+      "open_pins": [],
+      "xy": [
+        453,
+        295
+      ]
+    },
+    {
+      "ref": "R7",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "PS_RB3_0_2",
+        "2": "VBUSM"
+      },
+      "open_pins": [],
+      "xy": [
+        511,
+        295
+      ]
+    },
+    {
+      "ref": "R4",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "VBUSP",
+        "2": "PS_RB3_1_1"
+      },
+      "open_pins": [],
+      "xy": [
+        395,
+        323
+      ]
+    },
+    {
+      "ref": "R6",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "PS_RB3_1_1",
+        "2": "PS_RB3_1_2"
+      },
+      "open_pins": [],
+      "xy": [
+        453,
+        323
+      ]
+    },
+    {
+      "ref": "R8",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "PS_RB3_1_2",
+        "2": "VBUSM"
+      },
+      "open_pins": [],
+      "xy": [
+        511,
+        323
+      ]
+    },
+    {
+      "ref": "R11",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "VBUSM",
+        "2": "PS_RB11_0_1"
+      },
+      "open_pins": [],
+      "xy": [
+        395,
+        365
+      ]
+    },
+    {
+      "ref": "R13",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "PS_RB11_0_1",
+        "2": "PS_RB11_0_2"
+      },
+      "open_pins": [],
+      "xy": [
+        453,
+        365
+      ]
+    },
+    {
+      "ref": "R15",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "PS_RB11_0_2",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        511,
+        365
+      ]
+    },
+    {
+      "ref": "R12",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "VBUSM",
+        "2": "PS_RB11_1_1"
+      },
+      "open_pins": [],
+      "xy": [
+        395,
+        393
+      ]
+    },
+    {
+      "ref": "R14",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "PS_RB11_1_1",
+        "2": "PS_RB11_1_2"
+      },
+      "open_pins": [],
+      "xy": [
+        453,
+        393
+      ]
+    },
+    {
+      "ref": "R16",
+      "symbol": "R",
+      "value": "510k",
+      "pins": {
+        "1": "PS_RB11_1_2",
+        "2": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        511,
+        393
+      ]
+    },
+    {
+      "ref": "TP_BUSP1",
+      "symbol": "TP",
+      "value": "TEST POINT",
+      "pins": {
+        "1": "VBUSP"
+      },
+      "open_pins": [],
+      "xy": [
+        520,
+        185
+      ]
+    },
+    {
+      "ref": "TP_BUSM1",
+      "symbol": "TP",
+      "value": "TEST POINT",
+      "pins": {
+        "1": "VBUSM"
+      },
+      "open_pins": [],
+      "xy": [
+        545,
+        185
+      ]
+    },
+    {
+      "ref": "TP_BUSN1",
+      "symbol": "TP",
+      "value": "TEST POINT",
+      "pins": {
+        "1": "VBUSN"
+      },
+      "open_pins": [],
+      "xy": [
+        570,
+        185
+      ]
+    }
+  ],
+  "net_aliases": {
+    "RSH1_1": "PS_SH1_UP",
+    "RSH2_1": "PS_SH2_UP",
+    "RSH3_1": "PS_SH3_UP"
+  }
+}
