@@ -1,0 +1,365 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid 3cfe8526-8987-4d28-b32d-098f46ffe25e)
+  (paper "A4")
+
+  (lib_symbols
+    (symbol "Study:R"
+      (pin_names (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects (font (size 1 1))))
+      (property "Value" "R"
+        (at 0 -3 0)
+        (effects (font (size 1 1))))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1 -2.5)
+          (end 1 2.5)
+          (stroke (width 0.2) (type default))
+          (fill (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 5 270)
+          (length 2.5)
+          (name "~" (effects (font (size 0.8 0.8))))
+          (number "1" (effects (font (size 0.8 0.8)))))
+        (pin passive line
+          (at 0 -5 90)
+          (length 2.5)
+          (name "~" (effects (font (size 0.8 0.8))))
+          (number "2" (effects (font (size 0.8 0.8)))))))
+
+    (symbol "Study:C"
+      (pin_names (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 0 0)
+        (effects (font (size 1 1))))
+      (property "Value" "C"
+        (at 0 -3 0)
+        (effects (font (size 1 1))))
+      (symbol "C_0_1"
+        (polyline
+          (pts (xy -2 -0.6) (xy 2 -0.6))
+          (stroke (width 0.2) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy -2 0.6) (xy 2 0.6))
+          (stroke (width 0.2) (type default))
+          (fill (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 5 270)
+          (length 4.4)
+          (name "~" (effects (font (size 0.8 0.8))))
+          (number "1" (effects (font (size 0.8 0.8)))))
+        (pin passive line
+          (at 0 -5 90)
+          (length 4.4)
+          (name "~" (effects (font (size 0.8 0.8))))
+          (number "2" (effects (font (size 0.8 0.8)))))))
+
+    (symbol "Study:AMC1301"
+      (pin_names (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 0 0)
+        (effects (font (size 1 1))))
+      (property "Value" "AMC1301"
+        (at 0 -3 0)
+        (effects (font (size 1 1))))
+      (symbol "AMC1301_0_1"
+        (rectangle
+          (start -10 20)
+          (end 10 -20)
+          (stroke (width 0.2) (type default))
+          (fill (type background))))
+      (symbol "AMC1301_1_1"
+        (pin passive line
+          (at -15 15 0)
+          (length 5)
+          (name "VDD1" (effects (font (size 0.8 0.8))))
+          (number "1" (effects (font (size 0.8 0.8)))))
+        (pin passive line
+          (at -15 5 0)
+          (length 5)
+          (name "VINP" (effects (font (size 0.8 0.8))))
+          (number "2" (effects (font (size 0.8 0.8)))))
+        (pin passive line
+          (at -15 -5 0)
+          (length 5)
+          (name "VINN" (effects (font (size 0.8 0.8))))
+          (number "3" (effects (font (size 0.8 0.8)))))
+        (pin passive line
+          (at -15 -15 0)
+          (length 5)
+          (name "GND1" (effects (font (size 0.8 0.8))))
+          (number "4" (effects (font (size 0.8 0.8)))))
+        (pin passive line
+          (at 15 15 180)
+          (length 5)
+          (name "VDD2" (effects (font (size 0.8 0.8))))
+          (number "8" (effects (font (size 0.8 0.8)))))
+        (pin passive line
+          (at 15 5 180)
+          (length 5)
+          (name "VOUTP" (effects (font (size 0.8 0.8))))
+          (number "7" (effects (font (size 0.8 0.8)))))
+        (pin passive line
+          (at 15 -5 180)
+          (length 5)
+          (name "VOUTN" (effects (font (size 0.8 0.8))))
+          (number "6" (effects (font (size 0.8 0.8)))))
+        (pin passive line
+          (at 15 -15 180)
+          (length 5)
+          (name "GND2" (effects (font (size 0.8 0.8))))
+          (number "5" (effects (font (size 0.8 0.8)))))))
+  )
+
+  (text "A-PHASE VN-RELATED EXCERPT; NOT THE COMPLETE SENSING SHEET"
+    (at 20 20 0)
+    (effects (font (size 1.2 1.2)) (justify left))
+    (uuid 00000000-0000-4000-8000-000000000001))
+
+  (symbol
+    (lib_id "Study:R")
+    (at 20 35 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 00000000-0000-4000-8000-000000000010)
+    (property "Reference" "R46"
+      (at 25 34 0)
+      (effects (font (size 1 1))))
+    (property "Value" "1.0M"
+      (at 25 36 0)
+      (effects (font (size 1 1))))
+    (instances
+      (project "input_voltage_vn_excerpt"
+        (path "/3cfe8526-8987-4d28-b32d-098f46ffe25e"
+          (reference "R46") (unit 1)))))
+
+  (symbol
+    (lib_id "Study:R")
+    (at 20 50 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 00000000-0000-4000-8000-000000000011)
+    (property "Reference" "R47"
+      (at 25 49 0)
+      (effects (font (size 1 1))))
+    (property "Value" "1.0M"
+      (at 25 51 0)
+      (effects (font (size 1 1))))
+    (instances
+      (project "input_voltage_vn_excerpt"
+        (path "/3cfe8526-8987-4d28-b32d-098f46ffe25e"
+          (reference "R47") (unit 1)))))
+
+  (symbol
+    (lib_id "Study:R")
+    (at 20 65 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 00000000-0000-4000-8000-000000000012)
+    (property "Reference" "R49"
+      (at 25 64 0)
+      (effects (font (size 1 1))))
+    (property "Value" "1.0M"
+      (at 25 66 0)
+      (effects (font (size 1 1))))
+    (instances
+      (project "input_voltage_vn_excerpt"
+        (path "/3cfe8526-8987-4d28-b32d-098f46ffe25e"
+          (reference "R49") (unit 1)))))
+
+  (symbol
+    (lib_id "Study:R")
+    (at 20 85 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 00000000-0000-4000-8000-000000000013)
+    (property "Reference" "R52"
+      (at 25 84 0)
+      (effects (font (size 1 1))))
+    (property "Value" "2.00k"
+      (at 25 86 0)
+      (effects (font (size 1 1))))
+    (instances
+      (project "input_voltage_vn_excerpt"
+        (path "/3cfe8526-8987-4d28-b32d-098f46ffe25e"
+          (reference "R52") (unit 1)))))
+
+  (symbol
+    (lib_id "Study:R")
+    (at 40 97 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 00000000-0000-4000-8000-000000000014)
+    (property "Reference" "R56"
+      (at 34 95 0)
+      (effects (font (size 1 1))))
+    (property "Value" "2.00k"
+      (at 34 98 0)
+      (effects (font (size 1 1))))
+    (instances
+      (project "input_voltage_vn_excerpt"
+        (path "/3cfe8526-8987-4d28-b32d-098f46ffe25e"
+          (reference "R56") (unit 1)))))
+
+  (symbol
+    (lib_id "Study:AMC1301")
+    (at 65 87 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 00000000-0000-4000-8000-000000000015)
+    (property "Reference" "U11"
+      (at 65 62 0)
+      (effects (font (size 1 1))))
+    (property "Value" "AMC1301DWVR"
+      (at 65 112 0)
+      (effects (font (size 1 1))))
+    (instances
+      (project "input_voltage_vn_excerpt"
+        (path "/3cfe8526-8987-4d28-b32d-098f46ffe25e"
+          (reference "U11") (unit 1)))))
+
+  (symbol
+    (lib_id "Study:C")
+    (at 35 130 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (uuid 00000000-0000-4000-8000-000000000016)
+    (property "Reference" "C27"
+      (at 41 129 0)
+      (effects (font (size 1 1))))
+    (property "Value" "0.1uF"
+      (at 41 132 0)
+      (effects (font (size 1 1))))
+    (instances
+      (project "input_voltage_vn_excerpt"
+        (path "/3cfe8526-8987-4d28-b32d-098f46ffe25e"
+          (reference "C27") (unit 1)))))
+
+  (wire
+    (pts (xy 20 27) (xy 20 30))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000020))
+  (wire
+    (pts (xy 20 40) (xy 20 45))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000021))
+  (wire
+    (pts (xy 20 55) (xy 20 60))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000022))
+  (wire
+    (pts (xy 20 70) (xy 20 80))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000023))
+  (wire
+    (pts (xy 20 90) (xy 20 105))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000024))
+  (wire
+    (pts (xy 20 80) (xy 45 80))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000025))
+  (wire
+    (pts (xy 45 80) (xy 45 82))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000026))
+  (wire
+    (pts (xy 45 82) (xy 50 82))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000027))
+  (wire
+    (pts (xy 20 105) (xy 40 105))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000028))
+  (wire
+    (pts (xy 40 105) (xy 40 102))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000029))
+  (wire
+    (pts (xy 40 92) (xy 50 92))
+    (stroke (width 0) (type default))
+    (uuid 00000000-0000-4000-8000-000000000030))
+
+  (junction
+    (at 20 80)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 00000000-0000-4000-8000-000000000040))
+
+  (label "V_A"
+    (at 20 27 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000050))
+  (label "V_N_Meas"
+    (at 20 105 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000051))
+  (label "5V_N2"
+    (at 50 72 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000052))
+  (label "V_N_Meas"
+    (at 50 102 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000053))
+  (label "3.3V"
+    (at 80 72 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000054))
+  (label "U11_VOUTP"
+    (at 80 82 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000055))
+  (label "U11_VOUTN"
+    (at 80 92 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000056))
+  (label "GND"
+    (at 80 102 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000057))
+  (label "5V_N2"
+    (at 35 125 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000058))
+  (label "V_N_Meas"
+    (at 35 135 0)
+    (effects (font (size 1 1)) (justify left bottom))
+    (uuid 00000000-0000-4000-8000-000000000059))
+
+  (text "V_N_Meas connects to filter V_N through top-level VN."
+    (at 20 155 0)
+    (effects (font (size 1 1)) (justify left))
+    (uuid 00000000-0000-4000-8000-000000000060))
+  (text "GND and V_N_Meas are different nets."
+    (at 20 162 0)
+    (effects (font (size 1 1)) (justify left))
+    (uuid 00000000-0000-4000-8000-000000000061))
+  (text "Omitted: B/C channels, U16 supply, U12 output stage, bypass parts and DNP C35."
+    (at 20 169 0)
+    (effects (font (size 1 1)) (justify left))
+    (uuid 00000000-0000-4000-8000-000000000062))
+  (text "Study excerpt only. All custom symbol pins are passive; ERC is not a design check."
+    (at 20 176 0)
+    (effects (font (size 1 1)) (justify left))
+    (uuid 00000000-0000-4000-8000-000000000063))
+)
