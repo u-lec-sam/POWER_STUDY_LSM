@@ -1,0 +1,951 @@
+{
+  "source": "user image.png, fileId 5402056, 2026-12-04",
+  "source_revision": "unknown",
+  "components": [
+    {
+      "ref": "XF1",
+      "kind": "Fuse",
+      "value": "65800001009",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_L1",
+          "xy": [
+            32,
+            55
+          ]
+        },
+        "2": {
+          "net": "F1",
+          "xy": [
+            48,
+            55
+          ]
+        }
+      }
+    },
+    {
+      "ref": "RT1",
+      "kind": "Thermistor",
+      "value": "value not shown",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "F1",
+          "xy": [
+            64,
+            55
+          ]
+        },
+        "2": {
+          "net": "PRE_A",
+          "xy": [
+            80,
+            55
+          ]
+        }
+      }
+    },
+    {
+      "ref": "XF2",
+      "kind": "Fuse",
+      "value": "65800001009",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_L2",
+          "xy": [
+            32,
+            70
+          ]
+        },
+        "2": {
+          "net": "F2",
+          "xy": [
+            48,
+            70
+          ]
+        }
+      }
+    },
+    {
+      "ref": "RT2",
+      "kind": "Thermistor",
+      "value": "value not shown",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "F2",
+          "xy": [
+            64,
+            70
+          ]
+        },
+        "2": {
+          "net": "PRE_B",
+          "xy": [
+            80,
+            70
+          ]
+        }
+      }
+    },
+    {
+      "ref": "XF3",
+      "kind": "Fuse",
+      "value": "65800001009",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_L3",
+          "xy": [
+            32,
+            85
+          ]
+        },
+        "2": {
+          "net": "F3",
+          "xy": [
+            48,
+            85
+          ]
+        }
+      }
+    },
+    {
+      "ref": "RT3",
+      "kind": "Thermistor",
+      "value": "value not shown",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "F3",
+          "xy": [
+            64,
+            85
+          ]
+        },
+        "2": {
+          "net": "PRE_C",
+          "xy": [
+            80,
+            85
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Lcm1",
+      "kind": "CMC3",
+      "value": "1.6mH / 54PR519-165",
+      "dnp": false,
+      "pins": {
+        "2": {
+          "net": "PRE_A",
+          "xy": [
+            97,
+            55
+          ]
+        },
+        "1": {
+          "net": "A0",
+          "xy": [
+            113,
+            55
+          ]
+        },
+        "4": {
+          "net": "PRE_B",
+          "xy": [
+            97,
+            70
+          ]
+        },
+        "3": {
+          "net": "B0",
+          "xy": [
+            113,
+            70
+          ]
+        },
+        "6": {
+          "net": "PRE_C",
+          "xy": [
+            97,
+            85
+          ]
+        },
+        "5": {
+          "net": "C0",
+          "xy": [
+            113,
+            85
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Lcm2",
+      "kind": "CMC3",
+      "value": "1.6mH / 54PR519-165",
+      "dnp": false,
+      "pins": {
+        "2": {
+          "net": "A1",
+          "xy": [
+            222,
+            55
+          ]
+        },
+        "1": {
+          "net": "V_A",
+          "xy": [
+            238,
+            55
+          ]
+        },
+        "4": {
+          "net": "B1",
+          "xy": [
+            222,
+            70
+          ]
+        },
+        "3": {
+          "net": "V_B",
+          "xy": [
+            238,
+            70
+          ]
+        },
+        "6": {
+          "net": "C1",
+          "xy": [
+            222,
+            85
+          ]
+        },
+        "5": {
+          "net": "V_C",
+          "xy": [
+            238,
+            85
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Ldm1",
+      "kind": "L",
+      "value": "value not shown",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "A0",
+          "xy": [
+            157,
+            55
+          ]
+        },
+        "2": {
+          "net": "A1",
+          "xy": [
+            173,
+            55
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Ldm2",
+      "kind": "L",
+      "value": "value not shown",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "B0",
+          "xy": [
+            157,
+            70
+          ]
+        },
+        "2": {
+          "net": "B1",
+          "xy": [
+            173,
+            70
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Ldm3",
+      "kind": "L",
+      "value": "value not shown",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "C0",
+          "xy": [
+            157,
+            85
+          ]
+        },
+        "2": {
+          "net": "C1",
+          "xy": [
+            173,
+            85
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cy1",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "C0",
+          "xy": [
+            32,
+            130
+          ]
+        },
+        "2": {
+          "net": "V_Earth",
+          "xy": [
+            48,
+            130
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cy2",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "B0",
+          "xy": [
+            32,
+            145
+          ]
+        },
+        "2": {
+          "net": "V_Earth",
+          "xy": [
+            48,
+            145
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cy3",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "A0",
+          "xy": [
+            32,
+            160
+          ]
+        },
+        "2": {
+          "net": "V_Earth",
+          "xy": [
+            48,
+            160
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cx4",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "C0",
+          "xy": [
+            112,
+            130
+          ]
+        },
+        "2": {
+          "net": "S_LEFT",
+          "xy": [
+            128,
+            130
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cx5",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "B0",
+          "xy": [
+            112,
+            145
+          ]
+        },
+        "2": {
+          "net": "S_LEFT",
+          "xy": [
+            128,
+            145
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cx6",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "A0",
+          "xy": [
+            112,
+            160
+          ]
+        },
+        "2": {
+          "net": "S_LEFT",
+          "xy": [
+            128,
+            160
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cx1",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "C1",
+          "xy": [
+            192,
+            130
+          ]
+        },
+        "2": {
+          "net": "S_RIGHT",
+          "xy": [
+            208,
+            130
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cx2",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "B1",
+          "xy": [
+            192,
+            145
+          ]
+        },
+        "2": {
+          "net": "S_RIGHT",
+          "xy": [
+            208,
+            145
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cx3",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "A1",
+          "xy": [
+            192,
+            160
+          ]
+        },
+        "2": {
+          "net": "S_RIGHT",
+          "xy": [
+            208,
+            160
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cvn1",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_C",
+          "xy": [
+            272,
+            130
+          ]
+        },
+        "2": {
+          "net": "V_N",
+          "xy": [
+            288,
+            130
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cvn2",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_B",
+          "xy": [
+            272,
+            145
+          ]
+        },
+        "2": {
+          "net": "V_N",
+          "xy": [
+            288,
+            145
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cvn3",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_A",
+          "xy": [
+            272,
+            160
+          ]
+        },
+        "2": {
+          "net": "V_N",
+          "xy": [
+            288,
+            160
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cvn4",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_C",
+          "xy": [
+            352,
+            130
+          ]
+        },
+        "2": {
+          "net": "S_CVN",
+          "xy": [
+            368,
+            130
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cvn5",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_B",
+          "xy": [
+            352,
+            145
+          ]
+        },
+        "2": {
+          "net": "S_CVN",
+          "xy": [
+            368,
+            145
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cvn6",
+      "kind": "C",
+      "value": "2200pF",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_A",
+          "xy": [
+            352,
+            160
+          ]
+        },
+        "2": {
+          "net": "S_CVN",
+          "xy": [
+            368,
+            160
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Rvn1",
+      "kind": "R",
+      "value": "2.00M",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_C",
+          "xy": [
+            32,
+            202
+          ]
+        },
+        "2": {
+          "net": "RVN_1_4",
+          "xy": [
+            48,
+            202
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Rvn4",
+      "kind": "R",
+      "value": "2.00M",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "RVN_1_4",
+          "xy": [
+            77,
+            202
+          ]
+        },
+        "2": {
+          "net": "RVN_4_7",
+          "xy": [
+            93,
+            202
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Rvn7",
+      "kind": "R",
+      "value": "2.00M",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "RVN_4_7",
+          "xy": [
+            122,
+            202
+          ]
+        },
+        "2": {
+          "net": "V_N",
+          "xy": [
+            138,
+            202
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Rvn2",
+      "kind": "R",
+      "value": "2.00M",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_B",
+          "xy": [
+            32,
+            220
+          ]
+        },
+        "2": {
+          "net": "RVN_2_5",
+          "xy": [
+            48,
+            220
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Rvn5",
+      "kind": "R",
+      "value": "2.00M",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "RVN_2_5",
+          "xy": [
+            77,
+            220
+          ]
+        },
+        "2": {
+          "net": "RVN_5_8",
+          "xy": [
+            93,
+            220
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Rvn8",
+      "kind": "R",
+      "value": "2.00M",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "RVN_5_8",
+          "xy": [
+            122,
+            220
+          ]
+        },
+        "2": {
+          "net": "V_N",
+          "xy": [
+            138,
+            220
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Rvn3",
+      "kind": "R",
+      "value": "2.00M",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_A",
+          "xy": [
+            32,
+            238
+          ]
+        },
+        "2": {
+          "net": "RVN_3_6",
+          "xy": [
+            48,
+            238
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Rvn6",
+      "kind": "R",
+      "value": "2.00M",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "RVN_3_6",
+          "xy": [
+            77,
+            238
+          ]
+        },
+        "2": {
+          "net": "RVN_6_9",
+          "xy": [
+            93,
+            238
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Rvn9",
+      "kind": "R",
+      "value": "2.00M",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "RVN_6_9",
+          "xy": [
+            122,
+            238
+          ]
+        },
+        "2": {
+          "net": "V_N",
+          "xy": [
+            138,
+            238
+          ]
+        }
+      }
+    },
+    {
+      "ref": "RN1",
+      "kind": "R",
+      "value": "0.02 ohm",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_N",
+          "xy": [
+            242,
+            202
+          ]
+        },
+        "2": {
+          "net": "S_CVN",
+          "xy": [
+            258,
+            202
+          ]
+        }
+      }
+    },
+    {
+      "ref": "Cm1",
+      "kind": "C",
+      "value": "0.1uF - DNP",
+      "dnp": true,
+      "pins": {
+        "1": {
+          "net": "S_CVN",
+          "xy": [
+            327,
+            202
+          ]
+        },
+        "2": {
+          "net": "V_BUSM",
+          "xy": [
+            343,
+            202
+          ]
+        }
+      }
+    },
+    {
+      "ref": "TP_VL1",
+      "kind": "TestPoint",
+      "value": "",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_L1",
+          "xy": [
+            215,
+            242
+          ]
+        }
+      }
+    },
+    {
+      "ref": "TP_VL2",
+      "kind": "TestPoint",
+      "value": "",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_L2",
+          "xy": [
+            250,
+            242
+          ]
+        }
+      }
+    },
+    {
+      "ref": "TP_VL3",
+      "kind": "TestPoint",
+      "value": "",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_L3",
+          "xy": [
+            285,
+            242
+          ]
+        }
+      }
+    },
+    {
+      "ref": "TP_E",
+      "kind": "TestPoint",
+      "value": "",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_Earth",
+          "xy": [
+            320,
+            242
+          ]
+        }
+      }
+    },
+    {
+      "ref": "TP_N",
+      "kind": "TestPoint",
+      "value": "",
+      "dnp": false,
+      "pins": {
+        "1": {
+          "net": "V_N",
+          "xy": [
+            355,
+            242
+          ]
+        }
+      }
+    }
+  ]
+}
