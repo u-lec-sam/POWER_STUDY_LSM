@@ -1,0 +1,506 @@
+{
+  "scope": "partial top-level logical connectivity",
+  "ports": [
+    {
+      "block": "U_FILTER",
+      "port": "V_L1",
+      "net": "AC_L1"
+    },
+    {
+      "block": "U_FILTER",
+      "port": "V_L2",
+      "net": "AC_L2"
+    },
+    {
+      "block": "U_FILTER",
+      "port": "V_L3",
+      "net": "AC_L3"
+    },
+    {
+      "block": "U_FILTER",
+      "port": "V_N",
+      "net": "VN"
+    },
+    {
+      "block": "U_FILTER",
+      "port": "V_Earth",
+      "net": "PE"
+    },
+    {
+      "block": "U_FILTER",
+      "port": "V_A",
+      "net": "V_A"
+    },
+    {
+      "block": "U_FILTER",
+      "port": "V_B",
+      "net": "V_B"
+    },
+    {
+      "block": "U_FILTER",
+      "port": "V_C",
+      "net": "V_C"
+    },
+    {
+      "block": "U_FILTER",
+      "port": "V_BUSM",
+      "net": "VBUSM"
+    },
+    {
+      "block": "U_POWER",
+      "port": "V_A",
+      "net": "V_A"
+    },
+    {
+      "block": "U_POWER",
+      "port": "V_B",
+      "net": "V_B"
+    },
+    {
+      "block": "U_POWER",
+      "port": "V_C",
+      "net": "V_C"
+    },
+    {
+      "block": "U_POWER",
+      "port": "Q1_Gate",
+      "net": "Q1_Gate"
+    },
+    {
+      "block": "U_POWER",
+      "port": "Q1_Source",
+      "net": "Q1_Source"
+    },
+    {
+      "block": "U_POWER",
+      "port": "Q2_Gate",
+      "net": "Q2_Gate"
+    },
+    {
+      "block": "U_POWER",
+      "port": "Q2_Source",
+      "net": "Q2_Source"
+    },
+    {
+      "block": "U_POWER",
+      "port": "Q3_Gate",
+      "net": "Q3_Gate"
+    },
+    {
+      "block": "U_POWER",
+      "port": "Q3_Source",
+      "net": "Q3_Source"
+    },
+    {
+      "block": "U_POWER",
+      "port": "VBUSP",
+      "net": "VBUSP"
+    },
+    {
+      "block": "U_POWER",
+      "port": "VBUSM",
+      "net": "VBUSM"
+    },
+    {
+      "block": "U_POWER",
+      "port": "VBUSN",
+      "net": "VBUSN"
+    },
+    {
+      "block": "U_POWER",
+      "port": "IL1_P",
+      "net": "IL1_P"
+    },
+    {
+      "block": "U_POWER",
+      "port": "IL1_N",
+      "net": "IL1_N"
+    },
+    {
+      "block": "U_POWER",
+      "port": "IL2_P",
+      "net": "IL2_P"
+    },
+    {
+      "block": "U_POWER",
+      "port": "IL2_N",
+      "net": "IL2_N"
+    },
+    {
+      "block": "U_POWER",
+      "port": "IL3_P",
+      "net": "IL3_P"
+    },
+    {
+      "block": "U_POWER",
+      "port": "IL3_N",
+      "net": "IL3_N"
+    },
+    {
+      "block": "U_POWER",
+      "port": "RSH1_1",
+      "net": "RSH1_1"
+    },
+    {
+      "block": "U_POWER",
+      "port": "RSH1_2",
+      "net": "RSH1_2"
+    },
+    {
+      "block": "U_POWER",
+      "port": "RSH2_1",
+      "net": "RSH2_1"
+    },
+    {
+      "block": "U_POWER",
+      "port": "RSH2_2",
+      "net": "RSH2_2"
+    },
+    {
+      "block": "U_POWER",
+      "port": "RSH3_1",
+      "net": "RSH3_1"
+    },
+    {
+      "block": "U_POWER",
+      "port": "RSH3_2",
+      "net": "RSH3_2"
+    },
+    {
+      "block": "U_VIN",
+      "port": "V_A",
+      "net": "V_A"
+    },
+    {
+      "block": "U_VIN",
+      "port": "V_B",
+      "net": "V_B"
+    },
+    {
+      "block": "U_VIN",
+      "port": "V_C",
+      "net": "V_C"
+    },
+    {
+      "block": "U_VIN",
+      "port": "V_N_Meas",
+      "net": "VN"
+    },
+    {
+      "block": "U_VIN",
+      "port": "V_L1_Fdbk",
+      "net": "V_L1_Fdbk"
+    },
+    {
+      "block": "U_VIN",
+      "port": "V_L2_Fdbk",
+      "net": "V_L2_Fdbk"
+    },
+    {
+      "block": "U_VIN",
+      "port": "V_L3_Fdbk",
+      "net": "V_L3_Fdbk"
+    },
+    {
+      "block": "U_VOUT",
+      "port": "V_P",
+      "net": "VBUSP"
+    },
+    {
+      "block": "U_VOUT",
+      "port": "V_M",
+      "net": "VBUSM"
+    },
+    {
+      "block": "U_VOUT",
+      "port": "V_N",
+      "net": "VBUSN"
+    },
+    {
+      "block": "U_VOUT",
+      "port": "V_BusPM_Fdbk",
+      "net": "V_BusPM_Fdbk"
+    },
+    {
+      "block": "U_VOUT",
+      "port": "V_BusMN_Fdbk",
+      "net": "V_BusMN_Fdbk"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "PWM1A",
+      "net": "PWM1A"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "PWM1B",
+      "net": "PWM1B"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "PWM2A",
+      "net": "PWM2A"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "PWM2B",
+      "net": "PWM2B"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "PWM3A",
+      "net": "PWM3A"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "PWM3B",
+      "net": "PWM3B"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "Q1_Gate",
+      "net": "Q1_Gate"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "Q1_Source",
+      "net": "Q1_Source"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "Q2_Gate",
+      "net": "Q2_Gate"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "Q2_Source",
+      "net": "Q2_Source"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "Q3_Gate",
+      "net": "Q3_Gate"
+    },
+    {
+      "block": "U_DRIVERS",
+      "port": "Q3_Source",
+      "net": "Q3_Source"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "IL1_P",
+      "net": "IL1_P"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "IL1_N",
+      "net": "IL1_N"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "IL2_P",
+      "net": "IL2_P"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "IL2_N",
+      "net": "IL2_N"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "IL3_P",
+      "net": "IL3_P"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "IL3_N",
+      "net": "IL3_N"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "RSH1_1",
+      "net": "RSH1_1"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "RSH1_2",
+      "net": "RSH1_2"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "RSH2_1",
+      "net": "RSH2_1"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "RSH2_2",
+      "net": "RSH2_2"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "RSH3_1",
+      "net": "RSH3_1"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "RSH3_2",
+      "net": "RSH3_2"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "IL1_Fdbk",
+      "net": "IL1_Fdbk"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "IL2_Fdbk",
+      "net": "IL2_Fdbk"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "IL3_Fdbk",
+      "net": "IL3_Fdbk"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "SD_CLK",
+      "net": "SD_CLK"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "SD_Data_I1",
+      "net": "SD_Data_I1"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "SD_Data_I2",
+      "net": "SD_Data_I2"
+    },
+    {
+      "block": "U_ISENSE",
+      "port": "SD_Data_I3",
+      "net": "SD_Data_I3"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "V_L1_Fdbk",
+      "net": "V_L1_Fdbk"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "V_L2_Fdbk",
+      "net": "V_L2_Fdbk"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "V_L3_Fdbk",
+      "net": "V_L3_Fdbk"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "IL1_Fdbk",
+      "net": "IL1_Fdbk"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "IL2_Fdbk",
+      "net": "IL2_Fdbk"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "IL3_Fdbk",
+      "net": "IL3_Fdbk"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "V_BusPM_Fdbk",
+      "net": "V_BusPM_Fdbk"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "V_BusMN_Fdbk",
+      "net": "V_BusMN_Fdbk"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "SD_CLK",
+      "net": "SD_CLK"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "SD_Data_I1",
+      "net": "SD_Data_I1"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "SD_Data_I2",
+      "net": "SD_Data_I2"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "SD_Data_I3",
+      "net": "SD_Data_I3"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "PWM1A",
+      "net": "PWM1A"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "PWM1B",
+      "net": "PWM1B"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "PWM2A",
+      "net": "PWM2A"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "PWM2B",
+      "net": "PWM2B"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "PWM3A",
+      "net": "PWM3A"
+    },
+    {
+      "block": "U_CTRL",
+      "port": "PWM3B",
+      "net": "PWM3B"
+    },
+    {
+      "block": "U_CPOWER",
+      "port": "12V",
+      "net": "12V"
+    },
+    {
+      "block": "U_CPOWER",
+      "port": "GND",
+      "net": "GND"
+    },
+    {
+      "block": "U_CPOWER",
+      "port": "5V",
+      "net": "5V"
+    },
+    {
+      "block": "U_CPOWER",
+      "port": "3.3V",
+      "net": "3.3V"
+    }
+  ],
+  "critical_nets": {
+    "VN": [
+      "U_FILTER.V_N",
+      "U_VIN.V_N_Meas"
+    ],
+    "VBUSN": [
+      "U_POWER.VBUSN",
+      "U_VOUT.V_N"
+    ]
+  },
+  "not_hierarchically_integrated": true
+}
